@@ -1,0 +1,12 @@
+{
+    "binary_model_loaded": true,
+    "multiclass_model_loaded": true,
+    "anomaly_model_loaded": true,
+    "severity_model_loaded": true,
+    "nvd_index_corpus_aligned": true,
+    "mitre_embeddings_aligned": true,
+    "vulnerability_classification_tested": true,
+    "nvd_retrieval_tested": true,
+    "mitre_retrieval_tested": true,
+    "network_integration_tested": true
+}
